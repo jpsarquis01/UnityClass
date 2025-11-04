@@ -1,0 +1,1703 @@
+fileFormatVersion: 2
+guid: bcc3789390f74c54d9a752dd55c1f2ca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1280620933613756818
+    second: Hoja de Animaciones_0
+  - first:
+      213: -5059851815056151178
+    second: Hoja de Animaciones_1
+  - first:
+      213: 7064123083465534476
+    second: Hoja de Animaciones_2
+  - first:
+      213: 7587410722814852821
+    second: Hoja de Animaciones_3
+  - first:
+      213: 5923236420534227105
+    second: Hoja de Animaciones_4
+  - first:
+      213: -2705536714340321499
+    second: Hoja de Animaciones_5
+  - first:
+      213: -1149008769671752385
+    second: Hoja de Animaciones_6
+  - first:
+      213: 4015345587221947521
+    second: Hoja de Animaciones_7
+  - first:
+      213: 2600278904551633744
+    second: Hoja de Animaciones_8
+  - first:
+      213: -8099657987918113971
+    second: Hoja de Animaciones_9
+  - first:
+      213: -599850093441576271
+    second: Hoja de Animaciones_10
+  - first:
+      213: 5580884161022911218
+    second: Hoja de Animaciones_11
+  - first:
+      213: 9201222516204796981
+    second: Hoja de Animaciones_12
+  - first:
+      213: -1691711359054890716
+    second: Hoja de Animaciones_13
+  - first:
+      213: -118724134925922853
+    second: Hoja de Animaciones_14
+  - first:
+      213: -2193331840950623884
+    second: Hoja de Animaciones_15
+  - first:
+      213: 7697495772223938442
+    second: Hoja de Animaciones_16
+  - first:
+      213: 7497987673385275930
+    second: Hoja de Animaciones_17
+  - first:
+      213: -6420863536005885694
+    second: Hoja de Animaciones_18
+  - first:
+      213: 5287619409783126070
+    second: Hoja de Animaciones_19
+  - first:
+      213: 6345935889715818178
+    second: Hoja de Animaciones_20
+  - first:
+      213: -6466852133943136862
+    second: Hoja de Animaciones_21
+  - first:
+      213: -2506288203749107796
+    second: Hoja de Animaciones_22
+  - first:
+      213: -7484876369032024645
+    second: Hoja de Animaciones_23
+  - first:
+      213: -2492372150367127264
+    second: Hoja de Animaciones_24
+  - first:
+      213: 4569177280807639538
+    second: Hoja de Animaciones_25
+  - first:
+      213: 3370727120025769332
+    second: Hoja de Animaciones_26
+  - first:
+      213: -7526898035209728846
+    second: Hoja de Animaciones_27
+  - first:
+      213: -6897622283088599562
+    second: Hoja de Animaciones_28
+  - first:
+      213: -2543723142165022950
+    second: Hoja de Animaciones_29
+  - first:
+      213: -8434116235863507737
+    second: Hoja de Animaciones_30
+  - first:
+      213: 7715863351955980787
+    second: Hoja de Animaciones_31
+  - first:
+      213: 8191164025156011453
+    second: Hoja de Animaciones_32
+  - first:
+      213: 2577790405916874538
+    second: Hoja de Animaciones_33
+  - first:
+      213: -1171785765517047680
+    second: Hoja de Animaciones_34
+  - first:
+      213: 5216204101978730395
+    second: Hoja de Animaciones_35
+  - first:
+      213: 3515238526182233877
+    second: Hoja de Animaciones_36
+  - first:
+      213: -4969840422868032137
+    second: Hoja de Animaciones_37
+  - first:
+      213: -7717017892659507297
+    second: Hoja de Animaciones_38
+  - first:
+      213: -7293357887247354219
+    second: Hoja de Animaciones_39
+  - first:
+      213: -9201348848104090331
+    second: Hoja de Animaciones_40
+  - first:
+      213: 1531445104547526755
+    second: Hoja de Animaciones_41
+  - first:
+      213: 3252234763409730205
+    second: Hoja de Animaciones_42
+  - first:
+      213: 7046242882437070866
+    second: Hoja de Animaciones_43
+  - first:
+      213: 5601873092958542353
+    second: Hoja de Animaciones_44
+  - first:
+      213: -131618828964214715
+    second: Hoja de Animaciones_45
+  - first:
+      213: -4354082720531800147
+    second: Hoja de Animaciones_46
+  - first:
+      213: -5585268770722367155
+    second: Hoja de Animaciones_47
+  - first:
+      213: 3827335648584216975
+    second: Hoja de Animaciones_48
+  - first:
+      213: 3533399554787025997
+    second: Hoja de Animaciones_49
+  - first:
+      213: 42271880687214403
+    second: Hoja de Animaciones_50
+  - first:
+      213: 9111046454406496830
+    second: Hoja de Animaciones_51
+  - first:
+      213: -5958049799738562894
+    second: Hoja de Animaciones_52
+  - first:
+      213: -8593830641702438267
+    second: Hoja de Animaciones_53
+  - first:
+      213: -1243137566054532425
+    second: Hoja de Animaciones_54
+  - first:
+      213: -4189380772336071935
+    second: Hoja de Animaciones_55
+  - first:
+      213: 906618579944676543
+    second: Hoja de Animaciones_56
+  - first:
+      213: -7827933238198094576
+    second: Hoja de Animaciones_57
+  - first:
+      213: -2364687677087399342
+    second: Hoja de Animaciones_58
+  - first:
+      213: -6182990368385686457
+    second: Hoja de Animaciones_59
+  - first:
+      213: -6126283719940882048
+    second: Hoja de Animaciones_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hoja de Animaciones_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1791
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ed500cb025a3ee0800000000000000
+      internalID: -1280620933613756818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_1
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1791
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d667b159bc7c9b0800000000000000
+      internalID: -5059851815056151178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_2
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1791
+        width: 130
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ca99f548ec80260800000000000000
+      internalID: 7064123083465534476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_3
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 1855
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de7e524ad5eb4960800000000000000
+      internalID: 7587410722814852821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_4
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 1791
+        width: 130
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0599e4420933250800000000000000
+      internalID: 5923236420534227105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_5
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1855
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527b7fe51b0047ad0800000000000000
+      internalID: -2705536714340321499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_6
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1791
+        width: 118
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3518e79c96ed00f0800000000000000
+      internalID: -1149008769671752385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_7
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1791
+        width: 118
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184ebc0998f59b730800000000000000
+      internalID: 4015345587221947521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_8
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1839
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053fdb603eb061420800000000000000
+      internalID: 2600278904551633744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_9
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1847
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d435cfb49fb389f80800000000000000
+      internalID: -8099657987918113971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_10
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1839
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b21ee5a487eca7f0800000000000000
+      internalID: -599850093441576271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_11
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1839
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2ef5e5398437d40800000000000000
+      internalID: 5580884161022911218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_12
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1843
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c76b9d02f41bf70800000000000000
+      internalID: 9201222516204796981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_13
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 1839
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4293a056b75d588e0800000000000000
+      internalID: -1691711359054890716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_14
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1599
+        width: 106
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd897f37053a5ef0800000000000000
+      internalID: -118724134925922853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_15
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1599
+        width: 106
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471a599bf48bf81e0800000000000000
+      internalID: -2193331840950623884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_16
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1599
+        width: 102
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f9a7b2f9ff2da60800000000000000
+      internalID: 7697495772223938442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1407
+        width: 129
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12136a10143e0860800000000000000
+      internalID: 7497987673385275930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1407
+        width: 130
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2015c1912a284e6a0800000000000000
+      internalID: -6420863536005885694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_19
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1407
+        width: 130
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638759396d5616940800000000000000
+      internalID: 5287619409783126070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_20
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1407
+        width: 130
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cee9e9c11b411850800000000000000
+      internalID: 6345935889715818178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_21
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1407
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ada75d3f302146a0800000000000000
+      internalID: -6466852133943136862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_22
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1407
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca758c65820e73dd0800000000000000
+      internalID: -2506288203749107796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_23
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1215
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd61245990602890800000000000000
+      internalID: -7484876369032024645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_24
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1215
+        width: 106
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0297a410cb0596dd0800000000000000
+      internalID: -2492372150367127264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_25
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1215
+        width: 114
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f91352478af86f30800000000000000
+      internalID: 4569177280807639538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_26
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 1215
+        width: 110
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47559efe47a37ce20800000000000000
+      internalID: 3370727120025769332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_27
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1215
+        width: 122
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc0dbebd161b8790800000000000000
+      internalID: -7526898035209728846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_28
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1023
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f56fa52419b640a0800000000000000
+      internalID: -6897622283088599562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_29
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1023
+        width: 122
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1730588741e2bcd0800000000000000
+      internalID: -2543723142165022950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_30
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1023
+        width: 122
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec300728fff3fa80800000000000000
+      internalID: -8434116235863507737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_31
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1023
+        width: 122
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f18ac496d0441b60800000000000000
+      internalID: 7715863351955980787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_32
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1023
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db50260484cdca170800000000000000
+      internalID: 8191164025156011453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_33
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 831
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27d51a67b626c320800000000000000
+      internalID: 2577790405916874538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_34
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 831
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0884f7dfd0bfcbfe0800000000000000
+      internalID: -1171785765517047680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_35
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 831
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fa06e7efda36840800000000000000
+      internalID: 5216204101978730395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_36
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 639
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5171cd5a0d2a8c030800000000000000
+      internalID: 3515238526182233877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_37
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 639
+        width: 126
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775e29c7774970bb0800000000000000
+      internalID: -4969840422868032137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_38
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 639
+        width: 126
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f42b6fc15a7e490800000000000000
+      internalID: -7717017892659507297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_39
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 447
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596f3d6b4a9c8ca90800000000000000
+      internalID: -7293357887247354219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_40
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 447
+        width: 126
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5255e4639fd3e4080800000000000000
+      internalID: -9201348848104090331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_41
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 447
+        width: 142
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368f0996539c04510800000000000000
+      internalID: 1531445104547526755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_42
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 447
+        width: 142
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9aa6374942422d20800000000000000
+      internalID: 3252234763409730205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_43
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 447
+        width: 122
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21049c8a19849c160800000000000000
+      internalID: 7046242882437070866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_44
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 515
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11adc96e5e9ddbd40800000000000000
+      internalID: 5601873092958542353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_45
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 523
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548c5d55f556c2ef0800000000000000
+      internalID: -131618828964214715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_46
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 515
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf1908a5d03393c0800000000000000
+      internalID: -4354082720531800147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_47
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 451
+        width: 122
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49b20225a32d72b0800000000000000
+      internalID: -5585268770722367155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_48
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 519
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f813d0a8e7d6d1530800000000000000
+      internalID: 3827335648584216975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_49
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 523
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44aa90ac28290130800000000000000
+      internalID: 3533399554787025997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_50
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 519
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f59503d0e269000800000000000000
+      internalID: 42271880687214403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_51
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 511
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e324bf65a70f07e70800000000000000
+      internalID: 9111046454406496830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_52
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 515
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6ee743641c05da0800000000000000
+      internalID: -5958049799738562894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_53
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 255
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a757d30949cb880800000000000000
+      internalID: -8593830641702438267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_54
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 255
+        width: 102
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba306858fc7fbee0800000000000000
+      internalID: -1243137566054532425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_55
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 255
+        width: 114
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b8e0442645cd5c0800000000000000
+      internalID: -4189380772336071935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_56
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 255
+        width: 114
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc1f548bc4f49c00800000000000000
+      internalID: 906618579944676543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_57
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 255
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015babba1389d5390800000000000000
+      internalID: -7827933238198094576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_58
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 63
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252467a1611fe2fd0800000000000000
+      internalID: -2364687677087399342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_59
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 63
+        width: 126
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744a5b2d40b913aa0800000000000000
+      internalID: -6182990368385686457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoja de Animaciones_60
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 63
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0814aa74a611bfaa0800000000000000
+      internalID: -6126283719940882048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hoja de Animaciones_0: -1280620933613756818
+      Hoja de Animaciones_1: -5059851815056151178
+      Hoja de Animaciones_10: -599850093441576271
+      Hoja de Animaciones_11: 5580884161022911218
+      Hoja de Animaciones_12: 9201222516204796981
+      Hoja de Animaciones_13: -1691711359054890716
+      Hoja de Animaciones_14: -118724134925922853
+      Hoja de Animaciones_15: -2193331840950623884
+      Hoja de Animaciones_16: 7697495772223938442
+      Hoja de Animaciones_17: 7497987673385275930
+      Hoja de Animaciones_18: -6420863536005885694
+      Hoja de Animaciones_19: 5287619409783126070
+      Hoja de Animaciones_2: 7064123083465534476
+      Hoja de Animaciones_20: 6345935889715818178
+      Hoja de Animaciones_21: -6466852133943136862
+      Hoja de Animaciones_22: -2506288203749107796
+      Hoja de Animaciones_23: -7484876369032024645
+      Hoja de Animaciones_24: -2492372150367127264
+      Hoja de Animaciones_25: 4569177280807639538
+      Hoja de Animaciones_26: 3370727120025769332
+      Hoja de Animaciones_27: -7526898035209728846
+      Hoja de Animaciones_28: -6897622283088599562
+      Hoja de Animaciones_29: -2543723142165022950
+      Hoja de Animaciones_3: 7587410722814852821
+      Hoja de Animaciones_30: -8434116235863507737
+      Hoja de Animaciones_31: 7715863351955980787
+      Hoja de Animaciones_32: 8191164025156011453
+      Hoja de Animaciones_33: 2577790405916874538
+      Hoja de Animaciones_34: -1171785765517047680
+      Hoja de Animaciones_35: 5216204101978730395
+      Hoja de Animaciones_36: 3515238526182233877
+      Hoja de Animaciones_37: -4969840422868032137
+      Hoja de Animaciones_38: -7717017892659507297
+      Hoja de Animaciones_39: -7293357887247354219
+      Hoja de Animaciones_4: 5923236420534227105
+      Hoja de Animaciones_40: -9201348848104090331
+      Hoja de Animaciones_41: 1531445104547526755
+      Hoja de Animaciones_42: 3252234763409730205
+      Hoja de Animaciones_43: 7046242882437070866
+      Hoja de Animaciones_44: 5601873092958542353
+      Hoja de Animaciones_45: -131618828964214715
+      Hoja de Animaciones_46: -4354082720531800147
+      Hoja de Animaciones_47: -5585268770722367155
+      Hoja de Animaciones_48: 3827335648584216975
+      Hoja de Animaciones_49: 3533399554787025997
+      Hoja de Animaciones_5: -2705536714340321499
+      Hoja de Animaciones_50: 42271880687214403
+      Hoja de Animaciones_51: 9111046454406496830
+      Hoja de Animaciones_52: -5958049799738562894
+      Hoja de Animaciones_53: -8593830641702438267
+      Hoja de Animaciones_54: -1243137566054532425
+      Hoja de Animaciones_55: -4189380772336071935
+      Hoja de Animaciones_56: 906618579944676543
+      Hoja de Animaciones_57: -7827933238198094576
+      Hoja de Animaciones_58: -2364687677087399342
+      Hoja de Animaciones_59: -6182990368385686457
+      Hoja de Animaciones_6: -1149008769671752385
+      Hoja de Animaciones_60: -6126283719940882048
+      Hoja de Animaciones_7: 4015345587221947521
+      Hoja de Animaciones_8: 2600278904551633744
+      Hoja de Animaciones_9: -8099657987918113971
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
