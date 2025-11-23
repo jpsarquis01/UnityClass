@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "MouseClick",
+    "maps": [
+        {
+            "name": "Mouse",
+            "id": "e3ed80df-2964-4a4c-96c7-a13ada2fff96",
+            "actions": [
+                {
+                    "name": "Click",
+                    "type": "Button",
+                    "id": "be157c03-4fe4-46a8-9a05-3afdccbcc7f8",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "88c05045-a129-48f4-9e22-eb7d57354a36",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
